@@ -1,0 +1,440 @@
+import { PlayerModel } from "../models/player-model";
+import { StatisticsModel } from "../models/statistics-model";
+
+const database: PlayerModel[] = [
+  {
+    id: 1,
+    name: "Lionel Messi",
+    club: "Inter Miami",
+    nationality: "Argentina",
+    position: "Forward",
+    statistics: {
+      Overall: 95,
+      Pace: 85,
+      Shooting: 94,
+      Passing: 95,
+      Dribbling: 97,
+      Defending: 35,
+      Physical: 65,
+    },
+  },
+  {
+    id: 2,
+    name: "Cristiano Ronaldo",
+    club: "Al Nassr",
+    nationality: "Portugal",
+    position: "Forward",
+    statistics: {
+      Overall: 93,
+      Pace: 82,
+      Shooting: 96,
+      Passing: 83,
+      Dribbling: 88,
+      Defending: 35,
+      Physical: 87,
+    },
+  },
+  {
+    id: 3,
+    name: "Neymar Jr",
+    club: "Santos",
+    nationality: "Brazil",
+    position: "Forward",
+    statistics: {
+      Overall: 89,
+      Pace: 86,
+      Shooting: 88,
+      Passing: 91,
+      Dribbling: 95,
+      Defending: 32,
+      Physical: 58,
+    },
+  },
+  {
+    id: 4,
+    name: "Kylian Mbappe",
+    club: "Real Madrid",
+    nationality: "France",
+    position: "Forward",
+    statistics: {
+      Overall: 94,
+      Pace: 97,
+      Shooting: 93,
+      Passing: 86,
+      Dribbling: 94,
+      Defending: 39,
+      Physical: 83,
+    },
+  },
+  {
+    id: 5,
+    name: "Vinicius Junior",
+    club: "Real Madrid",
+    nationality: "Brazil",
+    position: "Winger",
+    statistics: {
+      Overall: 91,
+      Pace: 96,
+      Shooting: 88,
+      Passing: 82,
+      Dribbling: 95,
+      Defending: 30,
+      Physical: 79,
+    },
+  },
+  {
+    id: 6,
+    name: "Jude Bellingham",
+    club: "Real Madrid",
+    nationality: "England",
+    position: "Midfielder",
+    statistics: {
+      Overall: 91,
+      Pace: 82,
+      Shooting: 87,
+      Passing: 89,
+      Dribbling: 90,
+      Defending: 78,
+      Physical: 88,
+    },
+  },
+  {
+    id: 7,
+    name: "Luka Modric",
+    club: "Retired",
+    nationality: "Croatia",
+    position: "Midfielder",
+    statistics: {
+      Overall: 90,
+      Pace: 70,
+      Shooting: 82,
+      Passing: 96,
+      Dribbling: 92,
+      Defending: 68,
+      Physical: 62,
+    },
+  },
+  {
+    id: 8,
+    name: "Toni Kroos",
+    club: "Retired",
+    nationality: "Germany",
+    position: "Midfielder",
+    statistics: {
+      Overall: 89,
+      Pace: 52,
+      Shooting: 81,
+      Passing: 99,
+      Dribbling: 81,
+      Defending: 70,
+      Physical: 65,
+    },
+  },
+  {
+    id: 9,
+    name: "Xavi Hernandez",
+    club: "Retired",
+    nationality: "Spain",
+    position: "Midfielder",
+    statistics: {
+      Overall: 91,
+      Pace: 62,
+      Shooting: 75,
+      Passing: 97,
+      Dribbling: 93,
+      Defending: 65,
+      Physical: 60,
+    },
+  },
+  {
+    id: 10,
+    name: "Andres Iniesta",
+    club: "Retired",
+    nationality: "Spain",
+    position: "Midfielder",
+    statistics: {
+      Overall: 92,
+      Pace: 72,
+      Shooting: 82,
+      Passing: 95,
+      Dribbling: 97,
+      Defending: 55,
+      Physical: 58,
+    },
+  },
+  {
+    id: 11,
+    name: "Sergio Ramos",
+    club: "Retired",
+    nationality: "Spain",
+    position: "Defender",
+    statistics: {
+      Overall: 89,
+      Pace: 78,
+      Shooting: 72,
+      Passing: 82,
+      Dribbling: 70,
+      Defending: 94,
+      Physical: 91,
+    },
+  },
+  {
+    id: 12,
+    name: "Thiago Silva",
+    club: "Fluminense",
+    nationality: "Brazil",
+    position: "Defender",
+    statistics: {
+      Overall: 87,
+      Pace: 55,
+      Shooting: 45,
+      Passing: 82,
+      Dribbling: 61,
+      Defending: 94,
+      Physical: 75,
+    },
+  },
+  {
+    id: 13,
+    name: "Robert Lewandowski",
+    club: "Barcelona",
+    nationality: "Poland",
+    position: "Striker",
+    statistics: {
+      Overall: 91,
+      Pace: 78,
+      Shooting: 96,
+      Passing: 82,
+      Dribbling: 86,
+      Defending: 35,
+      Physical: 88,
+    },
+  },
+  {
+    id: 14,
+    name: "Kevin De Bruyne",
+    club: "Napoli",
+    nationality: "Belgium",
+    position: "Midfielder",
+    statistics: {
+      Overall: 89,
+      Pace: 68,
+      Shooting: 88,
+      Passing: 96,
+      Dribbling: 86,
+      Defending: 55,
+      Physical: 78,
+    },
+  },
+  {
+    id: 15,
+    name: "Mohamed Salah",
+    club: "Liverpool",
+    nationality: "Egypt",
+    position: "Winger",
+    statistics: {
+      Overall: 90,
+      Pace: 91,
+      Shooting: 92,
+      Passing: 84,
+      Dribbling: 92,
+      Defending: 45,
+      Physical: 75,
+    },
+  },
+  {
+    id: 16,
+    name: "Manuel Neuer",
+    club: "Retired",
+    nationality: "Germany",
+    position: "Goalkeeper",
+    statistics: {
+      Overall: 89,
+      Pace: 60,
+      Shooting: 35,
+      Passing: 91,
+      Dribbling: 55,
+      Defending: 90,
+      Physical: 83,
+    },
+  },
+  {
+    id: 17,
+    name: "Iker Casillas",
+    club: "Retired",
+    nationality: "Spain",
+    position: "Goalkeeper",
+    statistics: {
+      Overall: 91,
+      Pace: 50,
+      Shooting: 20,
+      Passing: 75,
+      Dribbling: 30,
+      Defending: 96,
+      Physical: 78,
+    },
+  },
+  {
+    id: 18,
+    name: "Gianluigi Buffon",
+    club: "Retired",
+    nationality: "Italy",
+    position: "Goalkeeper",
+    statistics: {
+      Overall: 93,
+      Pace: 45,
+      Shooting: 15,
+      Passing: 70,
+      Dribbling: 25,
+      Defending: 98,
+      Physical: 86,
+    },
+  },
+  {
+    id: 19,
+    name: "Ronaldinho",
+    club: "Retired",
+    nationality: "Brazil",
+    position: "Midfielder",
+    statistics: {
+      Overall: 93,
+      Pace: 85,
+      Shooting: 88,
+      Passing: 91,
+      Dribbling: 99,
+      Defending: 35,
+      Physical: 70,
+    },
+  },
+  {
+    id: 20,
+    name: "Ronaldo Nazario",
+    club: "Retired",
+    nationality: "Brazil",
+    position: "Striker",
+    statistics: {
+      Overall: 96,
+      Pace: 95,
+      Shooting: 97,
+      Passing: 82,
+      Dribbling: 96,
+      Defending: 30,
+      Physical: 91,
+    },
+  },
+  {
+    id: 21,
+    name: "David Beckham",
+    club: "Retired",
+    nationality: "England",
+    position: "Midfielder",
+    statistics: {
+      Overall: 85,
+      Pace: 76,
+      Shooting: 82,
+      Passing: 90,
+      Dribbling: 70,
+      Defending: 70,
+      Physical: 72,
+    },
+  },
+  {
+    id: 22,
+    name: "Paolo Maldini",
+    club: "Retired",
+    nationality: "Italy",
+    position: "Defender",
+    statistics: {
+      Overall: 94,
+      Pace: 84,
+      Shooting: 55,
+      Passing: 86,
+      Dribbling: 72,
+      Defending: 99,
+      Physical: 88,
+    },
+  },
+  {
+    id: 23,
+    name: "Ronald Koeman",
+    club: "Retired",
+    nationality: "Netherlands",
+    position: "Defender",
+    statistics: {
+      Overall: 88,
+      Pace: 60,
+      Shooting: 88,
+      Passing: 92,
+      Dribbling: 70,
+      Defending: 82,
+      Physical: 77,
+    },
+  },
+  {
+    id: 24,
+    name: "Kaka",
+    club: "Retired",
+    nationality: "Brazil",
+    position: "Midfielder",
+    statistics: {
+      Overall: 91,
+      Pace: 92,
+      Shooting: 88,
+      Passing: 89,
+      Dribbling: 94,
+      Defending: 35,
+      Physical: 78,
+    },
+  },
+  {
+    id: 25,
+    name: "Danilo Santos",
+    club: "Flamengo",
+    nationality: "Brazil",
+    position: "Everything",
+    statistics: {
+      Overall: 100,
+      Pace: 100,
+      Shooting: 100,
+      Passing: 100,
+      Dribbling: 100,
+      Defending: 100,
+      Physical: 100,
+    },
+  },
+];
+export const findAllPlayers = async (): Promise<PlayerModel[]> => {
+  return database;
+};
+
+export const findPlayerById = async (
+  id: number,
+): Promise<PlayerModel | undefined> => {
+  return database.find((p) => p.id === id);
+};
+
+export const insertPlayer = async (player: PlayerModel) => {
+  database.push(player);
+};
+
+export const deleteOnePlayer = async (id: number) => {
+  const index = database.findIndex((p) => p.id === id);
+
+  if (index !== -1) {
+    database.splice(index, 1);
+    return true;
+  }
+  return false;
+};
+
+export const updateOnePlayer = async (
+  id: number,
+  statistics: StatisticsModel,
+): Promise<PlayerModel> => {
+  const playerIndex = database.findIndex((p) => p.id === id);
+
+  if (playerIndex !== -1) {
+    database[playerIndex].statistics = statistics;
+  }
+  return database[playerIndex];
+};

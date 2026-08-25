@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "name": "Real Madrid"
+    },
+    {
+        "id": 2,
+        "name": "Barcelona"
+    },
+    {
+        "id": 3,
+        "name": "Manchester City"
+    },
+    {
+        "id": 4,
+        "name": "Liverpool"
+    },
+    {
+        "id": 5,
+        "name": "Manchester United"
+    },
+    {
+        "id": 6,
+        "name": "Bayern Munich"
+    },
+    {
+        "id": 7,
+        "name": "Paris Saint-Germain"
+    },
+    {
+        "id": 8,
+        "name": "Chelsea"
+    },
+    {
+        "id": 9,
+        "name": "Arsenal"
+    },
+    {
+        "id": 10,
+        "name": "Inter Milan"
+    },
+    {
+        "id": 11,
+        "name": "AC Milan"
+    },
+    {
+        "id": 12,
+        "name": "Juventus"
+    },
+    {
+        "id": 13,
+        "name": "Flamengo"
+    },
+    {
+        "id": 14,
+        "name": "Santos"
+    },
+    {
+        "id": 15,
+        "name": "Fluminense"
+    },
+    {
+        "id": 16,
+        "name": "Inter Miami"
+    },
+    {
+        "id": 17,
+        "name": "Al Nassr"
+    },
+    {
+        "id": 18,
+        "name": "Ajax"
+    },
+    {
+        "id": 19,
+        "name": "Borussia Dortmund"
+    },
+    {
+        "id": 20,
+        "name": "Atletico Madrid"
+    },
+    {
+        "id": 21,
+        "name": "AS Monaco"
+    },
+    {
+        "id": 22,
+        "name": "Porto"
+    },
+    {
+        "id": 23,
+        "name": "Benfica"
+    },
+    {
+        "id": 24,
+        "name": "Tottenham Hotspur"
+    },
+    {
+        "id": 25,
+        "name": "Retired"
+    }
+]
